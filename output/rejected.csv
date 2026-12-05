@@ -1,0 +1,4 @@
+﻿customer_id,full_name,email,phone,error_reason
+KH001,Khách hàng trùng mã,duplicate@example.com,0900000051,Duplicate customer ID
+KH051,,missingname@example.com,0900000052,Missing customer name
+KH052,Khách hàng lỗi email,invalid-email,0900000053,Invalid email format

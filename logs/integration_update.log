@@ -1,0 +1,7 @@
+2026-12-04 23:30:37,502 | INFO | START - TechStore incremental update
+2026-12-04 23:30:37,505 | INFO | Prepared update: legacy_KH001 | Name: Nguyễn Văn An | Phone: 0909999999
+2026-12-04 23:30:37,507 | INFO | Total records: 1
+2026-12-04 23:30:37,507 | INFO | Valid records: 1
+2026-12-04 23:30:37,507 | INFO | Rejected records: 0
+2026-12-04 23:30:37,508 | INFO | Processing time: 0.0048 seconds
+2026-12-04 23:30:37,508 | INFO | END - Incremental update preparation

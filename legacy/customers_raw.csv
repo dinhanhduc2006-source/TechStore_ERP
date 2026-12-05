@@ -1,0 +1,54 @@
+﻿customer_id,full_name,email,phone
+KH001,Nguyễn Văn An,customer001@example.com,0900000001
+KH002,Nguyễn Thị Bình,customer002@example.com,0900000002
+KH003,Nguyễn Minh Châu,customer003@example.com,0900000003
+KH004,Nguyễn Quang Dũng,customer004@example.com,0900000004
+KH005,Nguyễn Thu Hà,customer005@example.com,0900000005
+KH006,Trần Văn An,customer006@example.com,0900000006
+KH007,Trần Thị Bình,customer007@example.com,0900000007
+KH008,Trần Minh Châu,customer008@example.com,0900000008
+KH009,Trần Quang Dũng,customer009@example.com,0900000009
+KH010,Trần Thu Hà,customer010@example.com,0900000010
+KH011,Lê Văn An,customer011@example.com,0900000011
+KH012,Lê Thị Bình,customer012@example.com,0900000012
+KH013,Lê Minh Châu,customer013@example.com,0900000013
+KH014,Lê Quang Dũng,customer014@example.com,0900000014
+KH015,Lê Thu Hà,customer015@example.com,0900000015
+KH016,Phạm Văn An,customer016@example.com,0900000016
+KH017,Phạm Thị Bình,customer017@example.com,0900000017
+KH018,Phạm Minh Châu,customer018@example.com,0900000018
+KH019,Phạm Quang Dũng,customer019@example.com,0900000019
+KH020,Phạm Thu Hà,customer020@example.com,0900000020
+KH021,Hoàng Văn An,customer021@example.com,0900000021
+KH022,Hoàng Thị Bình,customer022@example.com,0900000022
+KH023,Hoàng Minh Châu,customer023@example.com,0900000023
+KH024,Hoàng Quang Dũng,customer024@example.com,0900000024
+KH025,Hoàng Thu Hà,customer025@example.com,0900000025
+KH026,Phan Văn An,customer026@example.com,0900000026
+KH027,Phan Thị Bình,customer027@example.com,0900000027
+KH028,Phan Minh Châu,customer028@example.com,0900000028
+KH029,Phan Quang Dũng,customer029@example.com,0900000029
+KH030,Phan Thu Hà,customer030@example.com,0900000030
+KH031,Vũ Văn An,customer031@example.com,0900000031
+KH032,Vũ Thị Bình,customer032@example.com,0900000032
+KH033,Vũ Minh Châu,customer033@example.com,0900000033
+KH034,Vũ Quang Dũng,customer034@example.com,0900000034
+KH035,Vũ Thu Hà,customer035@example.com,0900000035
+KH036,Đặng Văn An,customer036@example.com,0900000036
+KH037,Đặng Thị Bình,customer037@example.com,0900000037
+KH038,Đặng Minh Châu,customer038@example.com,0900000038
+KH039,Đặng Quang Dũng,customer039@example.com,0900000039
+KH040,Đặng Thu Hà,customer040@example.com,0900000040
+KH041,Bùi Văn An,customer041@example.com,0900000041
+KH042,Bùi Thị Bình,customer042@example.com,0900000042
+KH043,Bùi Minh Châu,customer043@example.com,0900000043
+KH044,Bùi Quang Dũng,customer044@example.com,0900000044
+KH045,Bùi Thu Hà,customer045@example.com,0900000045
+KH046,Đỗ Văn An,customer046@example.com,0900000046
+KH047,Đỗ Thị Bình,customer047@example.com,0900000047
+KH048,Đỗ Minh Châu,customer048@example.com,0900000048
+KH049,Đỗ Quang Dũng,customer049@example.com,0900000049
+KH050,Đỗ Thu Hà,customer050@example.com,0900000050
+KH001,Khách hàng trùng mã,duplicate@example.com,0900000051
+KH051,,missingname@example.com,0900000052
+KH052,Khách hàng lỗi email,invalid-email,0900000053

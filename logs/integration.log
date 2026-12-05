@@ -1,0 +1,9 @@
+2026-12-04 23:06:54,340 | INFO | START - TechStore data integration
+2026-12-04 23:06:54,344 | WARNING | Rejected KH001: Duplicate customer ID
+2026-12-04 23:06:54,344 | WARNING | Rejected KH051: Missing customer name
+2026-12-04 23:06:54,344 | WARNING | Rejected KH052: Invalid email format
+2026-12-04 23:06:54,345 | INFO | Total records: 53
+2026-12-04 23:06:54,345 | INFO | Valid records: 50
+2026-12-04 23:06:54,346 | INFO | Rejected records: 3
+2026-12-04 23:06:54,346 | INFO | Processing time: 0.0055 seconds
+2026-12-04 23:06:54,346 | INFO | END - Data integration preparation

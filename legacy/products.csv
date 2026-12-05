@@ -1,0 +1,21 @@
+﻿id,name,default_code,list_price,standard_price,type,is_storable
+legacy_SP001,Laptop Dell Inspiron 15,SP001,15000000,12500000,Goods,True
+legacy_SP002,Laptop Asus Vivobook 14,SP002,14000000,11500000,Goods,True
+legacy_SP003,Laptop HP Pavilion 15,SP003,17000000,14500000,Goods,True
+legacy_SP004,Laptop Lenovo IdeaPad 3,SP004,13000000,11000000,Goods,True
+legacy_SP005,iPhone 15 128GB,SP005,18000000,15500000,Goods,True
+legacy_SP006,Samsung Galaxy A55,SP006,9000000,7500000,Goods,True
+legacy_SP007,Xiaomi Redmi Note 13,SP007,5000000,4200000,Goods,True
+legacy_SP008,iPad Gen 10,SP008,10000000,8500000,Goods,True
+legacy_SP009,Samsung Galaxy Tab A9,SP009,4500000,3700000,Goods,True
+legacy_SP010,Man hinh Dell 24 inch,SP010,3500000,2800000,Goods,True
+legacy_SP011,Chuot Logitech G102,SP011,450000,320000,Goods,True
+legacy_SP012,Ban phim Logitech K380,SP012,650000,480000,Goods,True
+legacy_SP013,Tai nghe Sony WH-CH520,SP013,1200000,950000,Goods,True
+legacy_SP014,Tai nghe Apple AirPods 2,SP014,2900000,2400000,Goods,True
+legacy_SP015,SSD Kingston 500GB,SP015,950000,750000,Goods,True
+legacy_SP016,SSD Samsung 1TB,SP016,2200000,1800000,Goods,True
+legacy_SP017,USB SanDisk 64GB,SP017,180000,120000,Goods,True
+legacy_SP018,Sac du phong Anker 10000mAh,SP018,750000,550000,Goods,True
+legacy_SP019,Webcam Logitech C270,SP019,600000,450000,Goods,True
+legacy_SP020,Loa Bluetooth JBL Go 3,SP020,950000,720000,Goods,True
